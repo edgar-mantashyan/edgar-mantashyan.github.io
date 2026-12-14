@@ -45,3 +45,8 @@
 .project-visual.visual-report{background:linear-gradient(145deg,#dbe5ea,#9fb4c1);color:#36536a}
 .project-visual.visual-report i{left:40%;top:30px;width:92px;height:135px;background:#fff;border:0;transform:none;box-shadow:10px 10px 0 #526c7b55}
 @media(max-width:600px){.brand-wordmark{font-size:10px}.brand-wordmark b{font-size:9px}.project-visual{height:210px}}
+
+/* Illustrative portfolio building artwork */
+.project-image{display:block;width:100%;height:210px;object-fit:cover;background:#dce8ed;border-bottom:1px solid #dce5ea}
+.project-card{overflow:hidden}
+@media(max-width:600px){.project-image{height:230px}}
